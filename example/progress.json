@@ -1,0 +1,94 @@
+{
+  "tasks": [
+    {
+      "id": "S1",
+      "name": "Add `getInventoryByBinId` to GrainMovementRepo",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S2",
+      "name": "Add `getBulkInventory` method for multiple bins",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S3",
+      "name": "Update BinRepo to use movement-based inventory",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S4",
+      "name": "Create INITIALIZATION movement type in schema",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S5",
+      "name": "Create migration script to generate initialization movements",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S6",
+      "name": "Run and verify migration script",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S7",
+      "name": "Remove `applyWeightDelta` from BinRepo",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S8",
+      "name": "Refactor TicketService to only create movements",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S9",
+      "name": "Update BinWithOccupancy calculation",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S10",
+      "name": "Update bin list/detail tRPC endpoints",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S11",
+      "name": "Update all bin-related tests",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S12",
+      "name": "Add integration tests for movement scenarios",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S13",
+      "name": "Add deprecation notice to `bins.totalWeight` column",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S14",
+      "name": "Update CLAUDE.md with movement-based inventory patterns",
+      "status": "completed",
+      "error": null
+    },
+    {
+      "id": "S15",
+      "name": "Run full test suite and verify acceptance criteria",
+      "status": "completed",
+      "error": null
+    }
+  ]
+}
